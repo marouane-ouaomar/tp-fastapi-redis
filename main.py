@@ -1,4 +1,4 @@
-"""L'application FastAPI. À COMPLÉTER : exercice 4. Lancer : python -m uvicorn main:app --reload"""
+"""Application du TP. Lancer avec python -m uvicorn main:app --reload."""
 import statistics
 import time
 from contextlib import asynccontextmanager

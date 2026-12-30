@@ -1,0 +1,27 @@
+Exercice 1 : RÉUSSI
+Création de la base, quelques secondes...
+Exercice 2 : RÉUSSI
+Exercice 3 : RÉUSSI
+Exercice 4 : RÉUSSI
+Exercice 5 : RÉUSSI
+
+200 requêtes, 10 clients en même temps
+
+                 Temps médian      95 % sous   Requêtes/s
+Sans Redis           251.2 ms       430.5 ms           37
+Avec Redis            60.7 ms        86.9 ms          152
+
+Avec Redis, l'application sert 4.2 fois plus de requêtes par seconde.
+
+GET /mesure?essais=30
+{
+  "essais": 30,
+  "sans_redis": {
+    "mediane_ms": 59.285
+  },
+  "premiere_lecture_avec_redis_ms": 66.63,
+  "avec_redis": {
+    "mediane_ms": 2.835
+  },
+  "fois_plus_rapide": 20.9
+}
