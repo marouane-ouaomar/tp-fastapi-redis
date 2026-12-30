@@ -1,0 +1,7 @@
+{
+  "framework": "fastapi",
+  "buildCommand": "python -c \"import base; base.creer_base()\"",
+  "functions": {
+    "main.py": {"includeFiles": "{catalogue.sqlite,static/**}"}
+  }
+}
